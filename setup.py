@@ -5,6 +5,8 @@ setup(
     version="1.0.0",
     description="Aggregate Semantic Grouping: compositional token embeddings with Product Quantization",
     url="https://github.com/KavinRV/Aggregate-Semantic-Grouping",
+    license="MIT",
+    license_files=["LICENSE", "licenses/*"],
     packages=find_packages(include=["asg", "asg.*"]),
     python_requires=">=3.10",
     install_requires=[

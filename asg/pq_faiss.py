@@ -1,4 +1,4 @@
-# Adapted from nanopq (https://github.com/matsui528/nanopq), with faiss k-means and a shared codebook option
+# Adapted from nanopq (https://github.com/matsui528/nanopq, licenses/nanopq.txt), with faiss k-means and a shared codebook option
 import faiss
 import numpy as np
 from tqdm import tqdm

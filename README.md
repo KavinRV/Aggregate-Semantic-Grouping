@@ -165,4 +165,6 @@ The `lm_head` codebook of mT5 is always trained. The batch size is the effective
 }
 ```
 
-`asg/pq_faiss.py` is adapted from [nanopq](https://github.com/matsui528/nanopq).
+## License
+
+Released under the [MIT License](LICENSE). `asg/pq_faiss.py` is adapted from [nanopq](https://github.com/matsui528/nanopq), also under the MIT License ([licenses/nanopq.txt](licenses/nanopq.txt)).
